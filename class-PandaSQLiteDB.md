@@ -9,19 +9,19 @@ PandaSQLite(db_path: str, auto_commit: bool = True, verbose: bool = False)
 - 'verbose': enable verbosity. This option enables print statements when executing SQL queries.
 ## Functions
 ### Query operations
-- query(query: str) -> pd.DataFrame: query database and return result as DataFrame
-- execute(statement: str) -> None: execute SQL statement with no return data
+- [query(query: str) -> pd.DataFrame](https://github.com/MarcelFerrari/PandaSQLite/wiki/query(query:-str)): query database and return result as DataFrame
+- [execute(statement: str) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/execute(statement:-str)): execute SQL statement with no return data
 ### Table operations
-- get_table(self, tname: str) -> pd.DataFrame: get whole table. Equivalent to querying "SELECT * FROM tname".    
-- create_table(self, tname: str, df: pd.DataFrame, if_exists='fail') -> None: create table from DataFrame.
-- update_table(self, tname: str, df: pd.DataFrame) -> None: update table with values in DataFrame.
-- replace_table(self, tname: str, df: pd.DataFrame) -> None: replace table with new table from Dataframe.
-- append_to_table(self, tname: str, df: pd.DataFrame) -> None: append data from DataFrame to table.
-- delete_table(self, tname: str) -> None: Delete table.
-- show_tables(self) -> pd.DataFrame:
+- [get_table(tname: str) -> pd.DataFrame](https://github.com/MarcelFerrari/PandaSQLite/wiki/get_table(tname:-str)): get whole table. Equivalent to querying `SELECT * FROM tname`.    
+- [create_table(tname: str, df: pd.DataFrame, if_exists='fail') -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/create_table(tname:-str,-df:-pd.DataFrame,-if_exists='fail')): create table from DataFrame.
+- [update_table(tname: str, df: pd.DataFrame) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/update_table(tname:-str,-df:-pd.DataFrame)): update table with values in DataFrame.
+- [replace_table(tname: str, df: pd.DataFrame) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/replace_table(tname:-str,-df:-pd.DataFrame)): replace table with new table from Dataframe.
+- [append_to_table(tname: str, df: pd.DataFrame) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/append_to_table(tname:-str,-df:-pd.DataFrame)): append data from DataFrame to table.
+- [delete_table(tname: str) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/delete_table(tname:-str)): Delete table.
+- [show_tables() -> pd.DataFrame](https://github.com/MarcelFerrari/PandaSQLite/wiki/show_tables()): show all names of tables in the database.
 ### Database operations
-- commit(self) -> None: commit changes to database.
-- import_data(self, tname: str, fpath: str, format: str, if_exists='fail', **kwargs) -> None: import data from file.
+- [commit() -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/commit()): commit changes to database.
+- [import_data(tname: str, fpath: str, format: str, if_exists='fail', **kwargs) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/import_data(tname:-str,-fpath:-str,-format:-str,-if_exists='fail',-**kwargs)): import data from file.
 
 ## Example
 
