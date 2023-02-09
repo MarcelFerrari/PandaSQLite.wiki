@@ -7,7 +7,7 @@ import_data(tname: str, fpath: str, format: str, if_exists='fail', **kwargs) -> 
 - `fpath`: path to the file containing the data.
 - `format`: format of the file. The supported formats are csv, fwf, excel, json.
 - `if_exists`: behavior if the table already exists: 'fail', 'replace' or 'append'.
-- `**kwargs`: Internally, import_data relies on the pandas I/O functions. `**kwargs` allows to pass additional options to those functions.
+- `**kwargs`: Internally, `import_data` relies on the pandas I/O functions. `**kwargs` allows to pass additional options to those functions.
 ### Example
 ```py
 # Import data from file 'data.csv' into a new table 'my_table'
