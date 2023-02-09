@@ -1,7 +1,4 @@
-update_table Function
 
-py
-Copy code
 Updates the contents of an existing table in the database with the contents of a Pandas DataFrame.
 
 ### Function
