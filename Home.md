@@ -4,4 +4,4 @@ Welcome to the documentation for the PandaSQLite library! This library provides 
 
 With its fast, reliable, and easy-to-use interface, PandaSQLite is perfect for data scientists, analysts, and developers who want to work with their data in a structured and efficient manner. Whether you're working on a Jupyter notebook or a standalone Python application, PandaSQLite has got you covered.
 
-In this documentation, you'll find detailed information on how to use the PandaSQLiteDB class and its member functions to perform common data management tasks. 
+In this documentation, you'll find detailed information on how to use the [PandaSQLiteDB class](https://github.com/MarcelFerrari/PandaSQLite/wiki/class-PandaSQLiteDB) and its member functions to perform common data management tasks.
