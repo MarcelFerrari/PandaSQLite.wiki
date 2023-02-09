@@ -1,8 +1,6 @@
-query
 The query function is used to execute a query that returns table data. It takes a single argument, the query string, and returns the result as a pandas DataFrame.
-
-py
-Copy code
+### Function
+```py
 def query(query: str) -> pd.DataFrame:
     """
     Execute query that returns table data.
@@ -13,14 +11,15 @@ def query(query: str) -> pd.DataFrame:
     Returns:
     - pd.DataFrame: result of the query
     """
-Example:
+```
+### Example:
 
-py
-Copy code
+```py
 # Connect to the database
 db = PandaSQLiteDB("example.sql")
 
 # Execute a query to get all data from the "table1" table
-result = db.query("SELECT * FROM table1")
+result = db.query("SELECT * FROM my_table")
 
-print(result)
+print(result.head())
+```
