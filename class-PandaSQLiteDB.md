@@ -18,7 +18,6 @@ PandaSQLite(db_path: str, auto_commit: bool = True, verbose: bool = False)
 - replace_table(self, tname: str, df: pd.DataFrame) -> None: replace table with new table from Dataframe.
 - append_to_table(self, tname: str, df: pd.DataFrame) -> None: append data from DataFrame to table.
 - delete_table(self, tname: str) -> None: Delete table.
-- delete_table(self, tname: str) -> None: Delete table.
 - show_tables(self) -> pd.DataFrame:
 ### Database operations
 - commit(self) -> None: commit changes to database.
