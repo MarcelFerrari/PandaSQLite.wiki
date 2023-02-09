@@ -1,4 +1,6 @@
-The query function is used to execute a query that returns table data. It takes a single argument, the query string, and returns the result as a pandas DataFrame.
+The query function is used to execute a query that returns table data. It takes a single argument, the query string, and returns the result as a pandas DataFrame. 
+
+**Warning:** executing SQL statements that do not return any data raises an error.
 ### Function
 ```py
 def query(query: str) -> pd.DataFrame:
