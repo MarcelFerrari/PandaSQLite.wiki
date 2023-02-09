@@ -1,5 +1,3 @@
-# class PandaSQLiteDB
-
 The PandaSQLiteDB class is the main interface for managing and storing data in the underlying SQLite database. 
 
 ## Constructor
