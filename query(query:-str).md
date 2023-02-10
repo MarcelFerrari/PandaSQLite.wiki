@@ -20,7 +20,7 @@ def query(query: str) -> pd.DataFrame:
 # Connect to the database
 db = PandaSQLiteDB("example.sql")
 
-# Execute a query to get all data from the "table1" table
+# Execute a query to get all data from the "my_table" table
 result = db.query("SELECT * FROM my_table")
 
 print(result.head())
