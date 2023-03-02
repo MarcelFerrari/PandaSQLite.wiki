@@ -22,6 +22,7 @@ PandaSQLite(db_path: str, auto_commit: bool = True, verbose: bool = False)
 ### Database operations
 - [commit() -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/commit()): commit changes to database.
 - [import_data(tname: str, fpath: str, format: str, if_exists='fail', **kwargs) -> None](https://github.com/MarcelFerrari/PandaSQLite/wiki/import_data(tname:-str,-fpath:-str,-format:-str,-if_exists='fail',-**kwargs)): import data from file.
+- [import_db(other, if_exists = 'fail', **kwargs)](https://github.com/MarcelFerrari/PandaSQLite/wiki/import_db(other,-if_exists-=-'fail',-**kwargs):): import external database
 
 ## Example
 
