@@ -4,8 +4,8 @@ Function
 ```py
 import_db(other, if_exists = 'fail', **kwargs): -> None
 ```
-* other: path to database or PandaSQLite database object.
-* if_exists: behavior in case of table name conflicts. Can be 'fail', 'replace' or 'append'.
+* `other`: path to database or PandaSQLite database object.
+* `if_exists`: behavior in case of table name conflicts. Can be 'fail', 'replace' or 'append'.
 
 Example
 ```py
